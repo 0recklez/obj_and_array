@@ -7,15 +7,16 @@ function chunk(arr, size) {
     let count = 0;
     let subarrays = []
     let result = []
-    arr.forEach(element => {
+    for (let i = 0; i < arr.length; i++) {
         count++;
-        subarrays.push(element)
+        subarrays.push(arr[i])
         if (count == size) {
             result.push(subarrays)
             count = 0;
             subarrays = []
         }
-    });
+    }
+
     if (arr.length % size != 0) {
         result.push(subarrays)
     }

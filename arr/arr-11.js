@@ -3,10 +3,22 @@ const numbers = [3, 7, 1, 9, 4, 6, 2];
 
 // Вызов:
 function findMax(numbers) {
-    return numbers.sort((a, b) => b - a)[0]
+    let result = -Infinity;
+    for (let i = 0; i < numbers.length; i++) {
+        if (numbers[i] > result) {
+            result = numbers[i]
+        }
+    }
+    return result
 }
 function findMin(numbers) {
-    return numbers.sort((a, b) => a - b)[0]
+    let result = +Infinity;
+    for (let i = 0; i < numbers.length; i++) {
+        if (numbers[i] < result) {
+            result = numbers[i]
+        }
+    }
+    return result
 }
 
 console.log(findMax(numbers))

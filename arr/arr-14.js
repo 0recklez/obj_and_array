@@ -7,7 +7,7 @@ function intersection(a, b) {
     let result = []
     for (let i of a) {
         for (let j of b) {
-            if (i == j) {
+            if (i === j) {
                 result.push(i)
             }
         }
